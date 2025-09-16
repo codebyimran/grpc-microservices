@@ -14,7 +14,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.vinsguru</groupId>
+            <groupId>com.amadeus</groupId>
             <artifactId>proto</artifactId>
             <version>${project.version}</version>
         </dependency>
